@@ -23,6 +23,7 @@ h1{
     text-align: center;
     color: #000;
     margin-bottom: 15px;
+    font-size: 28px;
 }
 
 .blue{
@@ -59,4 +60,5 @@ select{
     padding: 8px;
     border: 1px solid #da44be;
     width: 84%;
+
 }
