@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" name="width=device-width, initial scale=1.0">  
+        <link rel="stylesheet" href="card.css">
+        <title>Card Practice</title> 
+    </head>
+    <body>
+        <main>
+            <h1>Create Your <span class="blue">Perfect Card</span></h1>
+            <p class="main">Design something special that comes from the heart</p>
+            <div class="card">
+                <h3>Occasion</h3>
+                <label for="occasion">
+                    <select id="occasion" name="occasion">
+                        <option value="birthday">Birthday</option>
+                        <option value="anniversary">Anniversary</option>
+                        <Option value="wedding">Wedding</Option>
+                        <Option value="graduation">Graduation</Option>
+                    </select>
+                </label>
+                <h3>Recipient Name</h3>
+                <label for="recipient-name">
+                    <input type="text" id="recipient-name" name="recipient-name" placeholder="Enter their name or nickname" max-length="20">
+                    <p class="short">0/20 characters</p>
+                </label>
+                <h3>Card Title</h3>
+                <label for="card-title">
+                    <input type="text" id="card-title" name="card-title" placeholder="Happy Birthday, Amazing Friend!" max-length="40">
+                    <p class="short">0/40 characters</p>
+                </label>
+                <h3>Your Message</h3>
+                <label for="message">
+                    <textarea id="message" name="message" rows="4" cols="50" placeholder="Wishing you a day filled with love and joy!" max-length="200"></textarea>
+                    <p class="short">0/200 characters</p>
+            </div>
+        </main>
+    </body>
+</html>
